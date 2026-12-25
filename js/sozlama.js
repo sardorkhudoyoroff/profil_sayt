@@ -186,7 +186,7 @@ const SOZLAMA = (function () {
       </section>
 
       <footer class="sz-hisob">
-        <a class="havola" href="panel.html" data-i="sz_panel"></a>
+        <a class="havola" href="https://sardorkhudoyoroff.github.io/dashme/panel.html" data-i="sz_panel"></a>
         <p><span id="sz-kim"></span> <button type="button" class="havola" id="sz-chiq" data-i="sz_chiq"></button></p>
       </footer>
     </div>

@@ -1,4 +1,4 @@
-/* Rasmni almashtirish oynasi: tepadagi doirada turgan surat uchun. Panel ham, sayt ham shuni ishlatadi, ko‘rinishi css/rasm.css da.
+/* Rasmni almashtirish oynasi: tepadagi doirada turgan surat uchun. Ko‘rinishi css/rasm.css da.
    Tanlangan rasm shu qurilmaning o‘zida qirqilib kichraytiriladi, asl fayl hech qayerga yuborilmaydi.
    Sahifada #rasm-och (tugma) va #rasm-ich (surat) bo‘lishi kerak, natijani qayerga saqlashni sahifaning o‘zi hal qiladi. */
 const RASM = (function () {
@@ -27,7 +27,7 @@ const RASM = (function () {
   };
   for (const k in MATN) Object.assign(MATNLAR[k], MATN[k]);
 
-  // Tugmalarda ikkala sahifaning sinfi ham turadi: qizilli va chiziqli panelniki, tugma-… saytniki
+  // Tugmalarda DashMe panelidan qolgan qizilli va chiziqli sinflari ham bor: css/rasm.css shularni ishlatadi
   document.body.insertAdjacentHTML("beforeend", `
 <dialog class="oyna rasm-oyna" id="rasm" aria-labelledby="rs-sar">
   <div class="rasm-bosh">

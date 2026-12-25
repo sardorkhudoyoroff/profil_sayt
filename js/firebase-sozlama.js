@@ -1,5 +1,5 @@
-/* Firebase loyihasining manzili. Bu yashirin kalit emas: yozuvlarni bazaning o‘zidagi qoidalar himoya qiladi.
-   null turganda birlashtirish ko‘rinmaydi, panel faqat shu brauzerda ishlaydi, saytda esa matnlar.js dagi asl ma’lumot turadi. */
+/* Firebase loyihasining manzili. DashMe paneli ham shu bazani ishlatadi, uning o‘z nusxasi bor. Bu yashirin kalit emas: yozuvlarni bazaning o‘zidagi qoidalar himoya qiladi.
+   null turganda sozlamalar yopiq bo‘ladi, saytda matnlar.js dagi asl ma’lumot turadi. */
 const FIREBASE_SOZLAMA = {
   apiKey: "AIzaSyAFt1Nwpxx_lKRuYC0yPWkQWmWtBEinXrk",
   authDomain: "dashme-panel.firebaseapp.com",
